@@ -1,4 +1,4 @@
-import heroImg from "@/assets/daksh-hero.jpg";
+import heroImg from "@/assets/daksh-hero.jpg.asset.json";
 import { Reveal } from "./Reveal";
 import { Particles } from "./Particles";
 import { Counter } from "./Counter";
@@ -107,7 +107,7 @@ export function Hero() {
             <div className="glass relative overflow-hidden rounded-[2rem] p-2 shadow-[var(--shadow-elegant)]">
               <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-br from-orange/20 via-transparent to-transparent" />
               <img
-                src={heroImg}
+                src={heroImg.url}
                 alt="Daksh Maluskar portrait"
                 width={1024}
                 height={1280}
@@ -121,7 +121,7 @@ export function Hero() {
                 <div className="h-9 w-px bg-white/15" />
                 <div className="text-right">
                   <div className="text-[10px] uppercase tracking-[0.3em] text-ash">Class of</div>
-                  <div className="font-display text-sm font-semibold text-snow">2027 · IT</div>
+                  <div className="font-display text-sm font-semibold text-snow">2028 · IT</div>
                 </div>
               </div>
             </div>
