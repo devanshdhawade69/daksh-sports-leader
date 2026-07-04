@@ -1,4 +1,4 @@
-import heroImg from "@/assets/daksh-hero.jpg";
+import heroImg from "@/assets/daksh-hero.jpg.asset.json";
 import { Reveal } from "./Reveal";
 import { Particles } from "./Particles";
 import { Counter } from "./Counter";
@@ -121,7 +121,7 @@ export function Hero() {
                 <div className="h-9 w-px bg-white/15" />
                 <div className="text-right">
                   <div className="text-[10px] uppercase tracking-[0.3em] text-ash">Class of</div>
-                  <div className="font-display text-sm font-semibold text-snow">2027 · IT</div>
+                  <div className="font-display text-sm font-semibold text-snow">2028 · IT</div>
                 </div>
               </div>
             </div>
