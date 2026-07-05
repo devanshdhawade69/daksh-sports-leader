@@ -7,7 +7,7 @@ const items = [
   { icon: Medal, title: "School Kho-Kho Captain", desc: "Led the team to Runner-Up in the tournament.", tag: "Captain" },
   { icon: Timer, title: "3rd Place — 400m Athletics", desc: "Podium finish in one of the toughest track events.", tag: "Athletics" },
   { icon: Bike, title: "Marathon & Cycling", desc: "Endurance participant — stamina built kilometre by kilometre.", tag: "Endurance" },
-  { icon: Flag, title: "Athletics Head", desc: "Managed the athletics vertical — training, selections, and events.", tag: "Leadership" },
+  { icon: Flag, title: "Athletics Extendee", desc: "Supported the athletics vertical — training, selections, and events.", tag: "Leadership" },
   { icon: Award, title: "Football Head — VIT", desc: "Full ownership of football operations at VIT.", tag: "Leadership" },
 ];
 
