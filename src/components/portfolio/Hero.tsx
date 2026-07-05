@@ -1,4 +1,4 @@
-import heroImg from "@/assets/daksh-hero.jpg.asset.json";
+import heroImg from "./../../assets/WhatsApp Image 2026-07-05 at 21.44.09.jpeg";
 import { Reveal } from "./Reveal";
 import { Particles } from "./Particles";
 import { Counter } from "./Counter";
@@ -107,7 +107,7 @@ export function Hero() {
             <div className="glass relative overflow-hidden rounded-[2rem] p-2 shadow-[var(--shadow-elegant)]">
               <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-br from-orange/20 via-transparent to-transparent" />
               <img
-                src={heroImg.url}
+                src={heroImg}
                 alt="Daksh Maluskar portrait"
                 width={1024}
                 height={1280}
