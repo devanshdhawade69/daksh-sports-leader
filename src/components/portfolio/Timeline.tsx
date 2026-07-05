@@ -3,9 +3,9 @@ import { Reveal } from "./Reveal";
 import { CheckCircle2 } from "lucide-react";
 
 const steps = [
-  { title: "Athletics Head", desc: "Led the athletics team — driving sprint and endurance training programs." },
-  { title: "Football Extendee", desc: "Extended into football operations, learning coordination and match logistics." },
+  { title: "Athletics Extendee", desc: "Extended into athletics operations, learning coordination and event logistics." },
   { title: "Football Head", desc: "Appointed to lead football at VIT — planning, coaching liaison, and match-day command." },
+  { title: "Conducted Football Tournament", desc: "Delivered a full inter-college style tournament with seamless coordination." },
   { title: "Successfully Conducted Football Tournament", desc: "Delivered a full inter-college style tournament with seamless coordination." },
   { title: "Ensured Player Safety and Medical Support", desc: "Set up on-ground medical presence and rapid response protocols." },
   { title: "Maintained Discipline with Zero Misconduct", desc: "Zero disciplinary incidents across the tournament — a standard, not an exception." },
